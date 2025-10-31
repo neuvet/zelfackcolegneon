@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Процесс поступления - Neon College</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Добавьте сюда тот же CSS что и в index.html */
+        :root {
+            --neon-blue: #0ff0fc;
+            --neon-pink: #ff00ff;
+            --neon-green: #00ff00;
+            --neon-purple: #bf00ff;
+            --dark-bg: #0a0a16;
+            --darker-bg: #050510;
+            --text-color: #ffffff;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: var(--dark-bg);
+            color: var(--text-color);
+            line-height: 1.6;
+            overflow-x: hidden;
+            background: linear-gradient(135deg, var(--darker-bg) 0%, var(--dark-bg) 100%);
+            min-height: 100vh;
+        }
+        
+        .neon-text {
+            text-shadow: 0 0 5px currentColor, 0 0 10px currentColor, 0 0 15px currentColor;
+        }
+        
+        /* Добавьте остальные стили из предыдущего кода */
+        /* ... */
+        
+        /* Admission specific styles */
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .step {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.3s;
+            border: 1px solid transparent;
+            position: relative;
+        }
+        
+        .step:hover {
+            transform: translateY(-10px);
+            border-color: var(--neon-blue);
+            box-shadow: 0 0 15px rgba(0, 240, 252, 0.3);
+        }
+        
+        .step-number {
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 40px;
+            height: 40px;
+            background: var(--neon-pink);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: var(--dark-bg);
+            box-shadow: 0 0 10px var(--neon-pink);
+        }
+        
+        .step-icon {
+            font-size: 3rem;
+            margin: 20px 0;
+            color: var(--neon-blue);
+        }
+        
+        .step h3 {
+            margin-bottom: 15px;
+            color: var(--neon-green);
+        }
+        
+        .deadlines {
+            background: rgba(255, 255, 255, 0.03);
+            padding: 80px 0;
+            margin-top: 80px;
+        }
+        
+        .deadline-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            margin-bottom: 15px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            border-left: 4px solid var(--neon-purple);
+        }
+        
+        .deadline-date {
+            color: var(--neon-pink);
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo neon-text"><i class="fas fa-graduation-cap"></i>NeonCollege</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="admission.html" style="color: var(--neon-pink);">Поступление</a></li>
+                <li><a href="documents.html">Документы</a></li>
+                <li><a href="specialties.html">Специальности</a></li>
+                <li><a href="faq.html">Вопросы</a></li>
+                <li><a href="contact.html">Контакты</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header" style="margin-top: 70px; padding: 80px 0; text-align: center;">
+        <div class="container">
+            <h1 class="neon-text" style="color: var(--neon-blue);">Процесс Поступления</h1>
+            <p style="font-size: 1.2rem; margin-top: 20px;">Все этапы поступления в нашем колледже</p>
+        </div>
+    </section>
+
+    <!-- Admission Process -->
+    <section class="admission-process">
+        <div class="container">
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">
+                        <i class="fas fa-user-check"></i>
+                    </div>
+                    <h3>Регистрация</h3>
+                    <p>Создайте личный кабинет на нашем портале и заполните анкету абитуриента</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">
+                        <i class="fas fa-file-upload"></i>
+                    </div>
+                    <h3>Подача документов</h3>
+                    <p>Загрузите сканы необходимых документов через личный кабинет</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">
+                        <i class="fas fa-clipboard-list"></i>
+                    </div>
+                    <h3>Вступительные испытания</h3>
+                    <p>Пройдите тестирование или собеседование по выбранной специальности</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Зачисление</h3>
+                    <p>Ожидайте приказа о зачислении и готовьтесь к началу учебы</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deadlines -->
+    <section class="deadlines">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="neon-text">Сроки подачи документов</h2>
+                <p>Важные даты для абитуриентов 2024 года</p>
+            </div>
+            <div class="deadlines-list">
+                <div class="deadline-item">
+                    <span>Начало приема документов</span>
+                    <span class="deadline-date">20 июня 2024</span>
+                </div>
+                <div class="deadline-item">
+                    <span>Завершение приема на бюджет</span>
+                    <span class="deadline-date">10 августа 2024</span>
+                </div>
+                <div class="deadline-item">
+                    <span>Завершение приема на контракт</span>
+                    <span class="deadline-date">25 августа 2024</span>
+                </div>
+                <div class="deadline-item">
+                    <span>Вступительные испытания</span>
+                    <span class="deadline-date">1-15 августа 2024</span>
+                </div>
+                <div class="deadline-item">
+                    <span>Издание приказов о зачислении</span>
+                    <span class="deadline-date">20-30 августа 2024</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Neon College</h3>
+                    <p>Современное образование для будущих профессионалов. Поступление 2024 открыто!</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Разделы</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="admission.html">Поступление</a></li>
+                        <li><a href="documents.html">Документы</a></li>
+                        <li><a href="specialties.html">Специальности</a></li>
+                        <li><a href="faq.html">Вопросы</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Полезные ссылки</h3>
+                    <ul class="footer-links">
+                        <li><a href="schedule.html">Расписание вступительных</a></li>
+                        <li><a href="samples.html">Образцы документов</a></li>
+                        <li><a href="pricing.html">Стоимость обучения</a></li>
+                        <li><a href="courses.html">Подготовительные курсы</a></li>
+                        <li><a href="tour.html">Виртуальный тур</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Neon College. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.menu-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
